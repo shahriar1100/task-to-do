@@ -1,0 +1,102 @@
+🔥 1. E-commerce Website (Must Build)
+
+👉 Features:
+
+Product list (API থেকে data)
+Add to cart
+Cart page
+Search & filter
+Responsive UI
+
+👉 Tech:
+
+React / Next.js
+Tailwind
+Fake API (FakeStore API)
+
+👉 Why important:
+➡️ Almost every company এটা দেখে judge করে
+
+===========================================
+
+🔥 2. Job Portal / Job Board
+
+👉 Features:
+
+Job listing
+Filter (location, category)
+Apply button (UI level)
+Details page
+
+👉 Bonus:
+
+Firebase auth add করলে 🔥
+
+===========================================
+
+🔥 3. Portfolio Website (Next.js)
+
+👉 Features:
+
+About me
+Skills
+Projects showcase
+Contact section
+
+👉 Why:
+➡️ এটাই তোমার main weapon
+
+===========================================
+
+🔥 4. Admin Dashboard
+
+👉 Features:
+
+Sidebar navigation
+Charts (Chart.js)
+Table data
+Dark mode
+
+👉 Why:
+➡️ Real company dashboard concept বোঝায়
+
+===========================================
+
+🔥 5. Blog Website (Next.js)
+
+👉 Features:
+
+Blog list
+Blog details
+SEO (Next.js advantage)
+
+👉 Bonus:
+
+Markdown / CMS (Sanity / Contentful)
+
+===========================================
+
+🔥 6. Real-time Chat App (Advanced)
+
+👉 Features:
+
+Login (Firebase)
+Real-time message
+User list
+
+👉 Why:
+➡️ Advanced level project (interviewer impressed)
+
+===========================================
+
+🔥 7. SaaS Landing Page
+
+👉 Features:
+
+Hero section
+Pricing
+Testimonials
+Animation
+
+👉 Why:
+➡️ UI skill show করার জন্য best
